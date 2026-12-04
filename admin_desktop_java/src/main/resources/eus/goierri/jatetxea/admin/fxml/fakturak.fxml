@@ -38,7 +38,7 @@
         </VBox>
 
         <!-- Gastuak -->
-        <VBox HBox.hgrow="ALWAYS" styleClass="metric-card metric-card-warning">
+        <VBox HBox.hgrow="ALWAYS" styleClass="metric-card, metric-card-warning">
             <Label text="GASTUAK GUZTIRA (EROSKETAK)" styleClass="metric-caption"/>
             <Label fx:id="totalExpensesLabel" text="—" styleClass="metric-value"/>
             <Label fx:id="expensesCountLabel" text="Hornitzaileen albaranak eta hornidurak" styleClass="muted-text"/>

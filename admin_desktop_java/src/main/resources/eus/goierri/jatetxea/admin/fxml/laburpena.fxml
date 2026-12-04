@@ -32,7 +32,7 @@
             <Label fx:id="menuCountLabel" text="—" styleClass="metric-value"/>
             <Label text="Menuaren katalogoan" styleClass="muted-text"/>
         </VBox>
-        <VBox HBox.hgrow="ALWAYS" styleClass="metric-card metric-card-warning">
+        <VBox HBox.hgrow="ALWAYS" styleClass="metric-card, metric-card-warning">
             <Label text="STOCK ALERTAK" styleClass="metric-caption"/>
             <Label fx:id="lowStockCountLabel" text="—" styleClass="metric-value"/>
             <Label text="Gutxieneko mailan edo azpitik" styleClass="muted-text"/>
