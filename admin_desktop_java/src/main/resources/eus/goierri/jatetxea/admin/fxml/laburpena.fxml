@@ -11,9 +11,9 @@
       fx:controller="eus.goierri.jatetxea.admin.controller.LaburpenKontrolagailua"
       stylesheets="@../css/app.css"
       spacing="22" styleClass="screen">
-    <padding>
+    <padding> 
         <Insets top="2" right="2" bottom="2" left="2"/>
-    </padding>
+    </padding> 
     <HBox alignment="CENTER_LEFT" spacing="16">
         <VBox spacing="5" HBox.hgrow="ALWAYS">
             <Label text="Egun on. Hona hemen jatetxearen egoera." styleClass="page-title"/>

@@ -7,6 +7,8 @@
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
@@ -29,35 +31,42 @@
     </HBox>
 
     <!-- Finantza KPI Txartelak (Irabaziak eta Gastuak) -->
-    <HBox spacing="14">
+    <GridPane hgap="14">
+        <columnConstraints>
+            <ColumnConstraints percentWidth="25" hgrow="ALWAYS"/>
+            <ColumnConstraints percentWidth="25" hgrow="ALWAYS"/>
+            <ColumnConstraints percentWidth="25" hgrow="ALWAYS"/>
+            <ColumnConstraints percentWidth="25" hgrow="ALWAYS"/>
+        </columnConstraints>
+
         <!-- Salmentak -->
-        <VBox HBox.hgrow="ALWAYS" styleClass="metric-card">
+        <VBox GridPane.columnIndex="0" maxWidth="Infinity" maxHeight="Infinity" styleClass="metric-card">
             <Label text="SALMENTAK GUZTIRA (SARRERAK)" styleClass="metric-caption"/>
             <Label fx:id="totalSalesLabel" text="—" styleClass="metric-value"/>
             <Label fx:id="salesCountLabel" text="Bezeroen ordainketak" styleClass="muted-text"/>
         </VBox>
 
         <!-- Gastuak -->
-        <VBox HBox.hgrow="ALWAYS" styleClass="metric-card, metric-card-warning">
+        <VBox GridPane.columnIndex="1" maxWidth="Infinity" maxHeight="Infinity" styleClass="metric-card, metric-card-warning">
             <Label text="GASTUAK GUZTIRA (EROSKETAK)" styleClass="metric-caption"/>
             <Label fx:id="totalExpensesLabel" text="—" styleClass="metric-value"/>
             <Label fx:id="expensesCountLabel" text="Hornitzaileen albaranak eta hornidurak" styleClass="muted-text"/>
         </VBox>
 
         <!-- Mozkin Garbia -->
-        <VBox HBox.hgrow="ALWAYS" styleClass="metric-card">
+        <VBox GridPane.columnIndex="2" maxWidth="Infinity" maxHeight="Infinity" styleClass="metric-card">
             <Label text="MOZKIN GARBIA (BALANTZEA)" styleClass="metric-caption"/>
             <Label fx:id="netProfitLabel" text="—" styleClass="metric-value"/>
             <Label fx:id="netProfitSubtitle" text="Salmentak - Gastuak" styleClass="muted-text"/>
         </VBox>
 
         <!-- BEZ Likidazioa -->
-        <VBox HBox.hgrow="ALWAYS" styleClass="metric-card">
+        <VBox GridPane.columnIndex="3" maxWidth="Infinity" maxHeight="Infinity" styleClass="metric-card">
             <Label text="BEZ LIKIDAZIOA (OGASUNA)" styleClass="metric-caption"/>
             <Label fx:id="vatBalanceLabel" text="—" styleClass="metric-value"/>
             <Label fx:id="vatDetailLabel" text="Jasotako BEZ vs Ordaindutako BEZ" styleClass="muted-text"/>
         </VBox>
-    </HBox>
+    </GridPane>
 
     <!-- Fakturen Taula eta Iragazkiak -->
     <VBox spacing="10" styleClass="card" VBox.vgrow="ALWAYS">
