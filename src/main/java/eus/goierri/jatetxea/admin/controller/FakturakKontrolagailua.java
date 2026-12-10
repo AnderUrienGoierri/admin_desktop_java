@@ -198,11 +198,12 @@ public final class FakturakKontrolagailua extends BaseAdminKontrolagailua {
         expensesCountLabel.setText(laburpena.gastuKopurua + " hornitzaile-faktura");
 
         netProfitLabel.setText(laburpena.getFormatMozkina());
+        netProfitLabel.getStyleClass().removeAll("metric-value-positive", "metric-value-negative");
         if (laburpena.mozkinGarbia >= 0) {
-            netProfitLabel.setStyle("-fx-text-fill: #16a34a;");
+            netProfitLabel.getStyleClass().add("metric-value-positive");
             netProfitSubtitle.setText("Mozkin garbi positiboa");
         } else {
-            netProfitLabel.setStyle("-fx-text-fill: #dc2626;");
+            netProfitLabel.getStyleClass().add("metric-value-negative");
             netProfitSubtitle.setText("Gastuak salmentak baino handiagoak");
         }
 

@@ -111,13 +111,29 @@
 }
 
 .metric-value {
-    -fx-font-size: 30px;
+    -fx-font-size: 26px;
     -fx-font-weight: bold;
-    -fx-text-fill: #881337;
+    -fx-text-fill: #1e293b;
+}
+
+.metric-card-success .metric-value,
+.metric-value-positive {
+    -fx-text-fill: #15803d;
 }
 
 .metric-card-warning .metric-value {
     -fx-text-fill: #c2410c;
+}
+
+.metric-card-danger .metric-value,
+.metric-value-negative {
+    -fx-text-fill: #dc2626;
+}
+
+.metric-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #64748b;
+    -fx-padding: 4px 0 0 0;
 }
 
 .card, .metric-card {
@@ -125,12 +141,12 @@
     -fx-background-radius: 10px;
     -fx-border-color: #e2e8f0;
     -fx-border-radius: 10px;
-    -fx-padding: 18px;
+    -fx-padding: 18px 20px;
 }
 
 .metric-card {
-    -fx-spacing: 8px;
-    -fx-min-height: 135px;
+    -fx-spacing: 6px;
+    -fx-min-height: 132px;
 }
 
 .callout {
